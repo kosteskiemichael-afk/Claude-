@@ -999,17 +999,17 @@
       "sold": 512,
       "their_delivered": 23.25,
       "price": 21.99,
-      "cad": "✏️ Claude can make this. No file. Fits your traveling-sprinkler gear line. Needs tooth counts/bore sizes.",
+      "cad": "✏️ Claude can make this — NEEDS MEASUREMENTS (worm wheel tooth count/OD/bore, worm pitch). Michael wants it only if no cotter/tension pin needed — design with keyed/D-bore once shaft size known.",
       "have": ""
     },
     {
-      "group": "NEW DEC 1 - NEED MAKING",
+      "group": "READY TO LIST",
       "title": "Technics SL-1600MK2 SL-1700MK2 SL-D33 SL-Q33 Turntable Tonearm Gear Replacement",
       "their": "https://www.ebay.com/itm/323707146252",
       "sold": 388,
       "their_delivered": 15.0,
       "price": 14.99,
-      "cad": "✏️ Claude can make this. No file. Fits your Technics line. Needs gear specs.",
+      "cad": "✅ Claude made it (Dec 1): 32T module 0.5, 20° PA, 3 mm face, 12 mm hub x 3.5 mm, 4.0 mm bore press-fit on splined shaft (4.1 alt). Specs from AudioKarma repair thread (SDP/SI A1M2MYZ05032 fits). Print with 0.2 mm nozzle if possible.",
       "have": ""
     },
     {
@@ -1020,16 +1020,6 @@
       "their_delivered": 12.0,
       "price": 13.99,
       "cad": "✏️ Claude can make this. Standard full-size 1911 grip dimensions are published. Use ORIGINAL designs only (no Punisher/Marvel logos).",
-      "have": ""
-    },
-    {
-      "group": "NEW DEC 1 - CHECK FILE",
-      "title": "Husky Tool Box Replacement Latch Heavy Duty PETG",
-      "their": "https://www.ebay.com/itm/316108595549",
-      "sold": 236,
-      "their_delivered": 13.99,
-      "price": 12.99,
-      "cad": "CC-BY file Printables 444047 (jyding) but designer says fit is loose, 0 makes — test print first; competitor Panda 3D owns its own design.",
       "have": ""
     }
   ],
