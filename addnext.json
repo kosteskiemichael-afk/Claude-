@@ -1029,7 +1029,7 @@
       "sold": 973,
       "their_delivered": 12.99,
       "price": 12.99,
-      "cad": "✏️ Claude can make this. Known: ~51T, ~34.3 mm OD, presses on ~14 mm hub with 2 flats, ~9 mm thick (blenddoor.com + gmtnation thread). Forum data conflicts (49 vs 51T) — need one confirmed measurement.",
+      "cad": "⏸ Needs a real gear. Forum STL (gmtnation) is NOT proven — its author says diameter was guessed 'until I have an actual gear'. Need: tooth count, OD, mating pinion tooth count, hub flats width (hub is 14 mm).",
       "have": ""
     },
     {
@@ -1039,7 +1039,7 @@
       "sold": 767,
       "their_delivered": 30.0,
       "price": 24.99,
-      "cad": "✏️ Claude can make this — no published gear specs; fits your Corvette buyers.",
+      "cad": "⏸ Needs a real gear to measure — no tooth count/diameter/bore published anywhere (checked Corvette Action Center, Corvette Magazine, Ecklers/Zip/MAM listings, Mercedes Source).",
       "have": ""
     },
     {
@@ -1049,7 +1049,7 @@
       "sold": 638,
       "their_delivered": 51.0,
       "price": 39.99,
-      "cad": "✏️ Claude can make this — no published gear specs.",
+      "cad": "⏸ Needs a real gear to measure — no tooth count/diameter/bore published anywhere (checked Corvette Action Center, Corvette Magazine, Ecklers/Zip/MAM listings, Mercedes Source).",
       "have": ""
     },
     {
@@ -1059,7 +1059,7 @@
       "sold": 600,
       "their_delivered": 40.0,
       "price": 29.99,
-      "cad": "✏️ Claude can make this — no published specs.",
+      "cad": "⏸ Needs a real gear to measure — no tooth count/diameter/bore published anywhere (checked Corvette Action Center, Corvette Magazine, Ecklers/Zip/MAM listings, Mercedes Source).",
       "have": ""
     },
     {
@@ -1069,7 +1069,7 @@
       "sold": 601,
       "their_delivered": 14.0,
       "price": 13.99,
-      "cad": "✏️ Claude can make this — no published specs.",
+      "cad": "⛔ Skip for PETG: OEM plastic gear fails from fatigue; aftermarket fixes (GruvenParts) use billet steel. PETG would fail the same way.",
       "have": ""
     }
   ],
